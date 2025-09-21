@@ -1,7 +1,7 @@
 {
   "name": "ds-arthur",
   "version": "1.0.0",
-  "description": "",
+  "description": "revisao",
   "main": "server.js",
   "type": "module",
   "scripts": {
